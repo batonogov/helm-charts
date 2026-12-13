@@ -881,6 +881,34 @@ entries:
         fingerprint: 5D7C22FEAC4A227FF0158B13BBBB36147927A19E
         url: https://raw.githubusercontent.com/batonogov/helm-charts/main/keys/helm-signing-key.asc
     apiVersion: v2
+    appVersion: 1.8.5
+    created: "2026-12-13T03:39:37.691961186Z"
+    description: Prometheus exporter for Xray-core tunnel health
+    digest: 98ef8535185f7cf7e112fed82d2d8bae0a2aeb4698c4fed0b669ddb60349a137
+    home: https://github.com/batonogov/xray-health-exporter
+    keywords:
+    - xray
+    - prometheus
+    - exporter
+    - monitoring
+    - vless
+    kubeVersion: '>=1.32.0-0'
+    maintainers:
+    - name: batonogov
+      url: https://github.com/batonogov
+    name: xray-health-exporter
+    sources:
+    - https://github.com/batonogov/helm-charts
+    - https://github.com/batonogov/xray-health-exporter
+    type: application
+    urls:
+    - https://github.com/batonogov/helm-charts/releases/download/xray-health-exporter-0.4.14/xray-health-exporter-0.4.14.tgz
+    version: 0.4.14
+  - annotations:
+      artifacthub.io/signKey: |
+        fingerprint: 5D7C22FEAC4A227FF0158B13BBBB36147927A19E
+        url: https://raw.githubusercontent.com/batonogov/helm-charts/main/keys/helm-signing-key.asc
+    apiVersion: v2
     appVersion: 1.8.4
     created: "2026-12-07T13:26:04.589716539Z"
     description: Prometheus exporter for Xray-core tunnel health
@@ -1564,4 +1592,4 @@ entries:
     urls:
     - https://github.com/batonogov/helm-charts/releases/download/xray-health-exporter-0.1.0/xray-health-exporter-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-07T13:26:04.590240137Z"
+generated: "2026-12-13T03:39:37.69209805Z"
