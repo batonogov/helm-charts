@@ -33,7 +33,7 @@ jobs:
         with:
           chart-search-root: charts
           fail-on-diff: 'false'
-          version: v1.14.2
+          version: v1.16.1
 
       - name: helm-docs check
         run: scripts/check-helm-docs.sh
