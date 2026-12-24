@@ -26,7 +26,7 @@ helm search repo batonogov
 
 - Each chart lives in its own directory under `charts/<name>/`.
 - Each chart is versioned independently per semver. Release tags are prefixed with the chart name, e.g. `doqa-0.1.0`.
-- `charts/<name>/README.md` is generated from `values.yaml` + `README.md.gotmpl` by [helm-docs](https://github.com/norwoodj/helm-docs). CI fails if it gets out of sync.
+- `charts/<name>/README.md` is generated from `values.yaml` + `README.md.gotmpl` by [helm-docs](https://github.com/norwoodj/helm-docs). CI fails if it gets out of sync. Generate it with the helm-docs version pinned in `.github/workflows/lint-test.yaml`; other versions can render it differently.
 - Helm v3.14+ or Helm v4 is supported.
 
 ## Local development
